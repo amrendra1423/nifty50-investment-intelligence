@@ -1,0 +1,11 @@
+# too large for GitHub (532 MB) — app works without it
+data/Data(additional)/SCRIP/
+
+# test fixtures & local junk
+data/_synthetic/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# not part of the app
+*.pdf
